@@ -27,3 +27,4 @@ airflow/secrets/*
 
 fraud_detection/fraudTest.csv
 fraud_detection/*.pkl
+modele/*.csv

@@ -1,0 +1,6 @@
+{
+    "MLFLOW_URI": "https://your-mlflow-tracking-server.hf.space",
+    "POSTGRESQL_URI": "postgresql://user:password@localhost:5432/mydatabase",
+    "FRAUD_API_URL": "https://your-fraud-api.hf.space",
+    "S3BucketName": "rescue-predict"
+  }

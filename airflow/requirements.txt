@@ -1,0 +1,10 @@
+apache-airflow[amazon]
+apache-airflow-providers-postgres
+pandas
+pytest
+mlflow
+requests
+numpy
+psycopg2-binary
+scikit-learn
+xgboost

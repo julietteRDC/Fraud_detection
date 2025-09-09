@@ -1,0 +1,29 @@
+airflow/config/variables.json
+airflow/config/connections.json
+
+.conda
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OSX
+.DS_Store
+
+# Airflow
+airflow/logs/*
+airflow/s3_files/*
+airflow/secrets/*
+
+fraud_detection/fraudTest.csv
+fraud_detection/*.pkl
